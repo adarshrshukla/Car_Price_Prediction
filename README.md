@@ -138,6 +138,6 @@ We cleaned the data, engineered features (age, vehicle type, usage rate, brand g
 
 ### 👤 Author
 **Adarsh Rajesh Shukla**
-[LinkedIn](https://www.linkedin.com/in/YOUR-PROFILE) · [GitHub](https://github.com/YOUR-USERNAME)
+[LinkedIn](www.linkedin.com/in/adarsh-shukla-a347b1457).
 
 ⭐ If you found this project useful, consider giving it a star!
