@@ -10,6 +10,7 @@
 
 A complete, end-to-end machine learning project that predicts the **selling price of a used vehicle (in lakh ₹)** from features such as present price, age, kilometres driven, fuel type, transmission, and a custom **brand goodwill** score.
 
+---
 
 ## 📌 Table of Contents
 - [Problem Statement](#-problem-statement)
@@ -24,6 +25,7 @@ A complete, end-to-end machine learning project that predicts the **selling pric
 - [Project Structure](#-project-structure)
 - [Conclusion](#-conclusion)
 
+---
 
 ## 🎯 Problem Statement
 Pricing a used vehicle fairly is hard: sellers don't know what to ask, and buyers don't know what to pay. This project builds a **regression model** that estimates a vehicle's resale price from its basic details, and shows how machine learning is used for price prediction in the real world.
@@ -44,7 +46,6 @@ Load Data → Preprocessing → EDA → Cleaning → Feature Extraction
 → Feature Selection → Model Training → Cross-Validation & Tuning
 → Evaluation → Error Analysis → Prediction
 ```
-
 1. **Preprocessing:** checked data types, missing values, duplicates and statistics.
 2. **EDA (Matplotlib):** price distribution, price vs present price, price vs age, average price by fuel type, boxplots by transmission and seller type.
 3. **Cleaning:** removed duplicates, standardised names, removed extreme outliers (a 5 lakh km vehicle and a 92 lakh Land Cruiser).
@@ -69,12 +70,12 @@ Load Data → Preprocessing → EDA → Cleaning → Feature Extraction
 ## 📊 Models and Results
 Evaluated on a held-out test set of 60 vehicles (prices in lakh ₹):
 
-| Model             | R²    | MAE (lakh)| RMSE(lakh)|
-|---------------- --|-------|-----------|-----------|
-| Ridge Regression  | 0.961 | 0.79      | 1.09      |
-| Linear Regression | 0.960 | 0.79      | 1.09      |
-| Gradient Boosting | 0.873 | 1.14      | 1.96      |
-| Random Forest     | 0.834 | 1.18      | 2.24      |
+| Model | R² | MAE (lakh) | RMSE (lakh) |
+|---|---|---|---|
+| **Ridge Regression** | **0.961** | **0.79** | **1.09** |
+| Linear Regression | 0.960 | 0.79 | 1.09 |
+| Gradient Boosting (tuned) | 0.873 | 1.14 | 1.96 |
+| Random Forest (tuned) | 0.834 | 1.18 | 2.24 |
 
 - **R²** shows how much of the price variation the model explains (closer to 1 is better).
 - **MAE** is the average error: the best model is off by about **₹79,000** on average.
@@ -112,6 +113,13 @@ Evaluated on a held-out test set of 60 vehicles (prices in lakh ₹):
 2. Upload `car_data.csv` using the folder icon in the left sidebar.
 3. Click **Runtime → Run all**.
 
+**Option 2: Locally**
+```bash
+git clone https://github.com/YOUR-USERNAME/YOUR-REPO.git
+cd YOUR-REPO
+pip install pandas numpy matplotlib scikit-learn jupyter
+jupyter notebook Car_Price_Prediction.ipynb
+```
 
 ## 📁 Project Structure
 ```
@@ -123,6 +131,7 @@ Evaluated on a held-out test set of 60 vehicles (prices in lakh ₹):
 ## ✅ Conclusion
 We cleaned the data, engineered features (age, vehicle type, usage rate, brand goodwill), selected features using correlation, and trained four regression models with cross-validation and tuning. The best model explains about **96% of the variation** in used-vehicle prices on unseen data, with an average error of roughly **₹79,000**. Present price, brand goodwill and age are the most important drivers, which matches how resale pricing works in the real world.
 
+---
 
 ### 🛠️ Tech Stack
 `Python` · `Pandas` · `NumPy` · `Matplotlib` · `Scikit-learn`
@@ -130,3 +139,5 @@ We cleaned the data, engineered features (age, vehicle type, usage rate, brand g
 ### 👤 Author
 **Adarsh Rajesh Shukla**
 [LinkedIn](https://www.linkedin.com/in/YOUR-PROFILE) · [GitHub](https://github.com/YOUR-USERNAME)
+
+⭐ If you found this project useful, consider giving it a star!
